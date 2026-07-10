@@ -1,0 +1,298 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OASIS | Espace de Coworking</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link href="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1600&q=80" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <div class="logo">
+            <h2>OASIS</h2>
+        </div>
+
+        <nav>
+
+            <ul>
+
+                <li><a href="#accueil">Accueil</a></li>
+
+                <li><a href="#apropos">À propos</a></li>
+
+                <li><a href="#services">Services</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section id="accueil" class="hero">
+
+        <div class="hero-content">
+
+            <h1>Travaillez autrement chez OASIS</h1>
+
+            <p>
+                Un espace moderne pour travailler, échanger et donner vie à vos projets
+                dans un cadre inspirant et convivial.
+            </p>
+
+            <a href="#contact" class="btn">Réserver un espace</a>
+
+        </div>
+
+    </section>
+
+    <!-- ================= A PROPOS ================= -->
+
+    <section id="apropos">
+
+        <h2>À propos</h2>
+
+        <div class="container">
+
+            <div class="image">
+
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80"
+     alt="Espace de coworking moderne">
+
+            </div>
+
+            <div class="text">
+
+                <p>
+
+                    OASIS est un espace de coworking moderne situé à Cotonou.
+
+                    Nous mettons à disposition des bureaux confortables,
+                    une connexion internet rapide, des salles de réunion
+                    et un environnement favorisant la créativité.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+
+    <section id="services">
+
+        <h2>Nos Services</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <i class="fa-solid fa-wifi"></i>
+
+                <h3>Internet Haut Débit</h3>
+
+                <p>Connexion fibre ultra rapide.</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-users"></i>
+
+                <h3>Salles de réunion</h3>
+
+                <p>Espaces équipés pour vos réunions professionnelles.</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-laptop"></i>
+
+                <h3>Bureaux équipés</h3>
+
+                <p>Travaillez dans un environnement confortable.</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-mug-hot"></i>
+
+                <h3>Café & Détente</h3>
+
+                <p>Pause café dans un espace convivial.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= AVANTAGES ================= -->
+
+    <section class="advantages">
+
+        <h2>Pourquoi choisir OASIS ?</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>Professionnel</h3>
+
+                <p>Un cadre calme et moderne.</p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Accessible</h3>
+
+                <p>Situé au cœur de Cotonou.</p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Flexible</h3>
+
+                <p>Réservation à l'heure, à la journée ou au mois.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= TEMOIGNAGES ================= -->
+
+    <section class="testimonials">
+
+        <h2>Témoignages</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <p>
+
+                    "Excellent espace de travail, calme et inspirant."
+
+                </p>
+
+                <h4>- Jean</h4>
+
+            </div>
+
+            <div class="card">
+
+                <p>
+
+                    "Le meilleur coworking de Cotonou."
+
+                </p>
+
+                <h4>- Nadège</h4>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+
+    <section id="contact">
+
+        <h2>Contactez-nous</h2>
+
+        <form action="https://formspree.io/f/xxxxxxxx" method="POST">
+
+            <input type="text" name="nom" placeholder="Nom complet" required>
+
+            <input type="email" name="email" placeholder="Adresse e-mail" required>
+
+            <input type="tel" name="telephone" placeholder="Téléphone">
+
+            <textarea name="message" rows="6" placeholder="Votre message"></textarea>
+
+            <button type="submit">
+
+                Envoyer
+
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+
+            © 2026 OASIS - Tous droits réservés.
+
+        </p>
+
+    </footer>
+
+    <script src="js/script.js">
+        document.querySelectorAll('nav a, .btn').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+        const targetId = this.getAttribute('href');
+        
+        if (targetId.startsWith('#')) {
+            e.preventDefault();
+            const targetElement = document.querySelector(targetId);
+            
+            if (targetElement) {
+                targetElement.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        }
+    });
+});
+
+const inputs = document.querySelectorAll('#contact input, #contact textarea');
+
+inputs.forEach(input => {
+    input.addEventListener('input', function() {
+        if (this.checkValidity()) {
+            this.style.backgroundColor = '#d4edda';
+        } else {
+            this.style.backgroundColor = '#fff';
+        }
+    });
+});
+
+    </script>
+
+</body>
+
+</html>
